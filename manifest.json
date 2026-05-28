@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Selection Popup on Alt",
+  "version": "0.1.0",
+  "description": "Hides the reader's text-selection popup. Hold Alt while selecting text to show it for that selection.",
+  "author": "Daniel Fuchs",
+  "homepage_url": "https://github.com/fuchsi3010/zotero-selection-popup-on-alt",
+  "applications": {
+    "zotero": {
+      "id": "selection-popup-on-alt@f31.eu",
+      "update_url": "https://github.com/fuchsi3010/zotero-selection-popup-on-alt/releases/latest/download/update.json",
+      "strict_min_version": "6.999",
+      "strict_max_version": "9.0.*"
+    }
+  }
+}

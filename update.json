@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "selection-popup-on-alt@f31.eu": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/fuchsi3010/zotero-selection-popup-on-alt/releases/download/v0.1.0/selection-popup-on-alt.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "6.999"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
