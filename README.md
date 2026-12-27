@@ -33,6 +33,7 @@ That's it — no toolchain, two files.
 
 - Zotero 7.x (tested on 7.0.24)
 - Zotero 10.x (tested on 10.0.11)
+- Zotero 11.x (tested on 11.0)
 
 ## License
 
