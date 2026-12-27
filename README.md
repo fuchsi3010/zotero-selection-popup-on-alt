@@ -32,7 +32,7 @@ That's it — no toolchain, two files.
 ## Compatibility
 
 - Zotero 7.x (tested on 7.0.24)
-- Zotero 8 beta (untested, expected to work)
+- Zotero 10.x (tested on 10.0.11)
 
 ## License
 
